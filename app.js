@@ -28,7 +28,7 @@ http.createServer((req,res)=>{
 }).listen(800,()=>console.log('http://localhost:800'));
 
 
-//import and exports and renaming
+//import  and renaming
 import {add,subract} from './math.js'
 console.log(add(2,3))
 console.log(subract(9,5))
